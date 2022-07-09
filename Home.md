@@ -16,6 +16,7 @@ It consists of:
     * [ScalaBench suite](https://www.scalabench.org/)
     * [SPECcpu](https://www.spec.org/cpu2017/): build files are not publicly available so they are not part of this repository
 * Jupyter notebooks that analyze data from `duet` tools
+* helper scripts to build images, move images, archive the package and initialize environment of fresh EC2 instances and run measurements there
 
 
 # TL;DR
