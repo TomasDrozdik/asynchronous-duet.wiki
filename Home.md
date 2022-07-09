@@ -7,16 +7,16 @@ Tool for running Asynchronous Duet Benchmarks.
 This repository contains multiple parts that were used to reasearch the topic of Asynchronous Duet Benchmarks for the Mater Thesis.
 
 It consists of:
-* python `duet` package that provides 2 tools:
-    1. `duetbench` for running benchmarks in asynchronous duet, synchronous duet and sequential configuration
-    2. `duetprocess` for processing results
-* docker build files for 3 benchmark suites:
+* python `duet` package ([install guide](https://github.com/TomasDrozdik/asynchronous-duet/wiki/Install)) that provides 2 tools:
+    1. [`duetbench`](https://github.com/TomasDrozdik/asynchronous-duet/wiki/duetbench) for running benchmarks in asynchronous duet, synchronous duet and sequential configuration
+    2. [`duetprocess`](https://github.com/TomasDrozdik/asynchronous-duet/wiki/duetprocess) for processing results
+* [Benchmark docker images](https://github.com/TomasDrozdik/asynchronous-duet/wiki/Benchmark-docker-images) for 3 benchmark suites:
     * [Renaissance suite](https://renaissance.dev/)
     * [DaCapo suite](https://dacapo-bench.org/)
     * [ScalaBench suite](https://www.scalabench.org/)
     * [SPECcpu](https://www.spec.org/cpu2017/): build files are not publicly available so they are not part of this repository
 * Jupyter notebooks that analyze data from `duet` tools
-* helper scripts to build images, move images, archive the package and initialize environment of fresh EC2 instances and run measurements there
+* [Helper scripts](https://github.com/TomasDrozdik/asynchronous-duet/wiki/Helper-scripts) to build images, move images, archive the package and initialize environment of fresh EC2 instances and run measurements there
 
 
 # TL;DR
