@@ -1,5 +1,3 @@
-# Install
-
 Ideally use python3 virtual environment:
 ```
 (venv)$ pip install .
