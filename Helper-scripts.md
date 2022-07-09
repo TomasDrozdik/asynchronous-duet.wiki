@@ -22,10 +22,10 @@ Initialize and run duetbench on fresh AWS Ubuntu22 AMI Instance
 
 Prerequisites:
 * Ubuntu22 EC2 instance
-* Existing duetbench tar archive on remote server that is accesible for reading from the instance
+* Existing duetbench tar archive on remote server that is accesible for reading from the instance with `wget`
     * archive has fixed structure created by `make-archive.sh`
-* Existing ftp server to publish results to
+* Existing ftp server to publish results to on `<ftp_url>`
 
 ```
-run-instance.sh <path_to_duetbench_archive>
+run-instance.sh <path_to_duetbench_archive> <ftp_url>
 ```
